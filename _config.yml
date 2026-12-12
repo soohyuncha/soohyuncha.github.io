@@ -19,6 +19,7 @@ header:
     - name: Career
     - name: Article
       slug: /articles/
+    - name: Gallery
 #    - name: Blog
 
 footer:

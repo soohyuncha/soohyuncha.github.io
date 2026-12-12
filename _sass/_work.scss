@@ -21,6 +21,11 @@
   margin-top: 16px;        /* top margin for whole publication block */
 }
 
+// First publication right under the "Publications" heading: same gap as other sections
+.work-item + .pub-wrapper {
+  margin-top: 10px;
+}
+
 .pub-bubble {
   width: 70px;
   margin-right: 1em;
@@ -35,15 +40,22 @@
 }
 
 .pub-content {
-	font-size: 16px;
+	font-size: 15px;
+}
+
+.career-intro {
+	font-size: 18px;
 }
 
 .career-content {
 	font-size: 20px;
 }
+// Block, not inline: an inline span with padding left an empty line
+// above and below each list.
 .career-desc {
-	font-size: 16px;
-	padding-left: 40px;
+	display: block;
+	font-size: 15px;
+	margin-top: 10px;
 }
 
 ul {
@@ -58,4 +70,20 @@ li {
 
 li > ul {
   padding-top: 10px; 
+}
+
+// Mobile: one step smaller text and conference badges
+@include media-query($on-mobile) {
+  .career-intro {
+    font-size: 15px;   // same as Home text on mobile
+  }
+
+  .career-desc,
+  .pub-content {
+    font-size: 14px;
+  }
+
+  .pub-bubble {
+    width: 62px;
+  }
 }
